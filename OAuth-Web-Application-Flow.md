@@ -8,12 +8,12 @@ change the allowed scopes for your OAuth2 credentials.
 Follow the steps to
 [configure a Google API Console project for the Google Ads API](https://developers.google.com/google-ads/api/docs/oauth/cloud-project).
 
-Caution: The example below requires that you register the following as one of
+:star: **IMPORTANT:** The example below requires that you register the following as one of
 the **Authorized redirect URIs** in your project:
-`http://localhost:8080/oauth2callback`.
 
-Take note of the **client ID** and **client secret**, then come back to this
-page.
+    http://localhost:8080/oauth2callback
+
+Take note of the **client ID** and **client secret**, then come back to this page.
 
 ### Step 2 - Setting up the client library
 
