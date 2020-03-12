@@ -8,7 +8,7 @@ Follow the steps to [configure a Google API Console project for the Google Ads A
 
 1.  In a terminal, navigate to the OAuth2 example.
 
-    * [authenticate_in_standalone_application.pl](//github.com/googleads/google-ads-perl/blob/master/examples/authentication/authenticate_in_standalone_application.pl)
+    * [authenticate_in_standalone_application.pl](https://github.com/googleads/google-ads-perl/blob/master/examples/authentication/authenticate_in_standalone_application.pl)
 
 1.  Run this example via the command line. You can either modify the `INSERT_XXX_HERE` values in the example before running or use arguments `-client_id` for client ID and `-client_secret` for client secret.
 
