@@ -9,5 +9,5 @@ For help with your OAuth credentials, choose one of the following guides:
 
 Other useful links:
 
-* [ChangeLog](/googleads/google-ads-perl/releases)
+* [ChangeLog](https://github.com/googleads/google-ads-perl/blob/master/ChangeLog)
 * [Releases](/googleads/google-ads-perl/releases)
